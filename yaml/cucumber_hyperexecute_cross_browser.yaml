@@ -44,7 +44,7 @@ uploadArtefacts:
       - target/surefire-reports/testng-results.xml
   - name: JsonReports
     path:
-      - target/cucumber-reports/CucumberTestReport.json
+      - target/cucumber-reports/*.json
 
 report: true
 partialReports:

@@ -22,7 +22,6 @@ import java.util.HashMap;
         plugin = {
                 "pretty",
                 "html:target/cucumber-reports/cucumber-pretty.html",
-                "json:target/cucumber-reports/CucumberTestReport.json",
                 "rerun:target/cucumber-reports/rerun.txt"
         })
 
@@ -31,9 +30,25 @@ public class TestRunner {
 
     public static RemoteWebDriver connection;
 
+    // Each <test> in xml/cucumber_*.xml (one per browser) gets its own JSON report, named after the
+    // tag filter and browser, so runs for other browsers or tags in the same task don't overwrite it:
+    // target/cucumber-reports/CucumberTestReport__<tag>__<browser>__<version>__<platform>.json
     @BeforeClass(alwaysRun = true)
-    public void setUpCucumber() {
-        testNGCucumberRunner = new TestNGCucumberRunner(this.getClass());
+    @Parameters({"browser", "version", "platform"})
+    public void setUpCucumber(String browser, String version, String platform) {
+        String tags = System.getProperty("cucumber.filter.tags");
+        String jsonPlugin = "json:target/cucumber-reports/CucumberTestReport__"
+                + String.join("__", slug(tags == null ? "all" : tags), slug(browser), slug(version), slug(platform))
+                + ".json";
+        testNGCucumberRunner = new TestNGCucumberRunner(this.getClass(), key -> {
+            String value = System.getProperty(key);
+            if (!"cucumber.plugin".equals(key)) return value;
+            return value == null || value.isBlank() ? jsonPlugin : value + "," + jsonPlugin;
+        });
+    }
+
+    private static String slug(String s) {
+        return s.toLowerCase().replaceAll("[^a-z0-9]+", "-").replaceAll("^-|-$", "");
     }
 
     @BeforeMethod(alwaysRun = true)

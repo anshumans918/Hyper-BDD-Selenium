@@ -45,7 +45,7 @@ uploadArtefacts:
       - target/surefire-reports/testng-results.xml
   - name: JsonReports
     path:
-      - target/cucumber-reports/CucumberTestReport.json
+      - target/cucumber-reports/*.json
 
 report: true
 partialReports:
@@ -54,6 +54,6 @@ partialReports:
   type: json
 
 testSuites:
-  - mvn test -Dplatname=mac -Dmaven.repo.local=m2_cache_dir -Dcucumber.options="--tags $cucumbertag"
+  - mvn test -Dplatname=mac -Dmaven.repo.local=m2_cache_dir -Dcucumber.filter.tags="$cucumbertag"
 
 jobLabel: [selenium-cucumber-java, mac, matrix]

@@ -1,0 +1,3646 @@
+[
+  {
+    "uri": "file:src/main/java/Features/BingSearch.feature",
+    "id": "bingsearchlt",
+    "name": "BingSearchLT",
+    "description": "HyperExecute job 76a1b453-ea59-408c-8f1c-bedbeb11715c: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=76a1b453-ea59-408c-8f1c-bedbeb11715c",
+    "keyword": "Feature",
+    "line": 1,
+    "tags": [],
+    "elements": [
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;chrome-latest-2-linux",
+        "name": "Perform Bing Search for LambdaTest [linux | chrome latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 349619661
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3913900048
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2691853801
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 103734135
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 464068749
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;chrome-latest-2-macos-catalina",
+        "name": "Perform Bing Search for LambdaTest [mac | chrome latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 287721000
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3645194000
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2954000000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 598573000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1432471000
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;chrome-latest-windows-11",
+        "name": "Perform Bing Search for LambdaTest [win | chrome latest / windows-11]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 461571200
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4068599200
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2888931400
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 102433700
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 503700900
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;firefox-latest-linux",
+        "name": "Perform Bing Search for LambdaTest [linux | firefox latest / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 391745582
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3519593357
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2058583176
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 118894170
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3069869850
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;firefox-latest-macos-catalina",
+        "name": "Perform Bing Search for LambdaTest [mac | firefox latest / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 545900000
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3250895000
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2008324000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 416126000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1889393000
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;firefox-latest-windows-10",
+        "name": "Perform Bing Search for LambdaTest [win | firefox latest / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 981501400
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3254390800
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2102718700
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 178120800
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 961129100
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;microsoft-edge-latest-1-windows-10",
+        "name": "Perform Bing Search for LambdaTest [win | microsoft-edge latest-1 / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 762184800
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4065150700
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2023526900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 125896700
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 305920900
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;microsoft-edge-latest-2-linux",
+        "name": "Perform Bing Search for LambdaTest [linux | microsoft-edge latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 292834741
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3689721343
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2015087477
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94541915
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 308569992
+            }
+          }
+        ]
+      },
+      {
+        "id": "bingsearch;bingsearchlt;perform-bing-search-for-lambdatest;microsoft-edge-latest-2-macos-catalina",
+        "name": "Perform Bing Search for LambdaTest [mac | microsoft-edge latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@BingSearch",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "that I am on the Bing app",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.BingSearchSteps.that_I_am_on_the_Bing_app()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 476615000
+            }
+          },
+          {
+            "name": "search for LambdaTest",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_text_box()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3587149000
+            }
+          },
+          {
+            "name": "click on the first result",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.BingSearchSteps.click_on_the_first_result()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2847205000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 433431000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1217349000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uri": "file:src/main/java/Features/LambdaTestSearch.feature",
+    "id": "add-new-item-to-todo-list",
+    "name": "Add new item to ToDo list",
+    "description": "HyperExecute job 76a1b453-ea59-408c-8f1c-bedbeb11715c: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=76a1b453-ea59-408c-8f1c-bedbeb11715c",
+    "keyword": "Feature",
+    "line": 1,
+    "tags": [],
+    "elements": [
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;chrome-latest-2-linux",
+        "name": "LambdaTest ToDo Scenario [linux | chrome latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 274613200
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 133294013
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99794343
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 297216886
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 168322466
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99968913
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 303788588
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;chrome-latest-2-macos-catalina",
+        "name": "LambdaTest ToDo Scenario [mac | chrome latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 510465000
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 126876000
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 68974000
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1056660000
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56109000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 222141000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 601325000
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;chrome-latest-windows-11",
+        "name": "LambdaTest ToDo Scenario [win | chrome latest / windows-11]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 567899400
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 123353200
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 79000700
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 624413900
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 308505600
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99295000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 294267900
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;firefox-latest-linux",
+        "name": "LambdaTest ToDo Scenario [linux | firefox latest / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 467104283
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140570687
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 134005350
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 453128528
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164682182
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107669202
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 980498087
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;firefox-latest-macos-catalina",
+        "name": "LambdaTest ToDo Scenario [mac | firefox latest / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 643746000
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 184727000
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 79137000
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 270610000
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 120114000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 177831000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1195837000
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;firefox-latest-windows-10",
+        "name": "LambdaTest ToDo Scenario [win | firefox latest / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1406099500
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 151086700
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96967800
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 289049800
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 321691100
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 170546800
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1436031700
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;microsoft-edge-latest-1-windows-10",
+        "name": "LambdaTest ToDo Scenario [win | microsoft-edge latest-1 / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 480624600
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 336243500
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 125099500
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 643635500
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 322165400
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 114536700
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 328875500
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;microsoft-edge-latest-2-linux",
+        "name": "LambdaTest ToDo Scenario [linux | microsoft-edge latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 272945317
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 123826354
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 133872030
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 381775139
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 110998629
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 83307092
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 523264876
+            }
+          }
+        ]
+      },
+      {
+        "id": "lambdatestsearch;add-new-item-to-todo-list;lambdatest-todo-scenario;microsoft-edge-latest-2-macos-catalina",
+        "name": "LambdaTest ToDo Scenario [mac | microsoft-edge latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 5,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@LambdaTestBlogSearch",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 520226000
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 115836000
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77141000
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 551169000
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 10,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 249374000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 268527000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 538393000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uri": "file:src/main/java/Features/SeleniumPlayground.feature",
+    "id": "seleniumplayground",
+    "name": "SeleniumPlayground",
+    "description": "HyperExecute job 76a1b453-ea59-408c-8f1c-bedbeb11715c: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=76a1b453-ea59-408c-8f1c-bedbeb11715c",
+    "keyword": "Feature",
+    "line": 1,
+    "tags": [],
+    "elements": [
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;chrome-latest-2-linux",
+        "name": "Testing on Selenium Playground [linux | chrome latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 304995085
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2458181199
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23354224396
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2378868291
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46765609
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 103981561
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 986688836
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;chrome-latest-2-macos-catalina",
+        "name": "Testing on Selenium Playground [mac | chrome latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 504930000
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2874928000
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24123484000
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2608323000
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46725000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 395466000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1009557000
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;chrome-latest-windows-11",
+        "name": "Testing on Selenium Playground [win | chrome latest / windows-11]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 634403800
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2437076700
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24130692300
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2321033000
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51219600
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 135657900
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 357098700
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;firefox-latest-linux",
+        "name": "Testing on Selenium Playground [linux | firefox latest / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 647055604
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2386082342
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23139012082
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2219690260
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70776797
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96409038
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 991236033
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;firefox-latest-macos-catalina",
+        "name": "Testing on Selenium Playground [mac | firefox latest / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 582368000
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2404743000
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23481377000
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2294340000
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45545000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 405542000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1410787000
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;firefox-latest-windows-10",
+        "name": "Testing on Selenium Playground [win | firefox latest / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1629409900
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2553750000
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23610289300
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2271361000
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50963000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 269094100
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1020524100
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;microsoft-edge-latest-1-windows-10",
+        "name": "Testing on Selenium Playground [win | microsoft-edge latest-1 / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 397628200
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2543505300
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23875352800
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2268478100
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30233900
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 101807200
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 368274400
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;microsoft-edge-latest-2-linux",
+        "name": "Testing on Selenium Playground [linux | microsoft-edge latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 693624105
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2524212502
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23605591721
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2264199157
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31815371
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 89544647
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 430487573
+            }
+          }
+        ]
+      },
+      {
+        "id": "seleniumplayground;seleniumplayground;testing-on-selenium-playground;microsoft-edge-latest-2-macos-catalina",
+        "name": "Testing on Selenium Playground [mac | microsoft-edge latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 6,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@SeleniumPlayground",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "I go to Selenium Playground home page",
+            "keyword": "Given ",
+            "line": 7,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.user_on_selenium_playground_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 461668000
+            }
+          },
+          {
+            "name": "I Click on Input Form Link",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.click_on_input_form_link()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2433901000
+            }
+          },
+          {
+            "name": "I enter items in the form",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenEnterItems()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23887786000
+            }
+          },
+          {
+            "name": "I click submit button",
+            "keyword": "When ",
+            "line": 10,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.WhenClickSubmitButton()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2389558000
+            }
+          },
+          {
+            "name": "I should verify if form submission was successful",
+            "keyword": "Then ",
+            "line": 11,
+            "match": {
+              "location": "Steps.SeleniumPlaygroundSteps.ThenVerifySubmitSuccessful()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36231000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 477586000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1157896000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uri": "file:src/main/java/Features/ToDoApp.feature",
+    "id": "add-new-item-to-todo-list",
+    "name": "Add new item to ToDo list",
+    "description": "HyperExecute job 76a1b453-ea59-408c-8f1c-bedbeb11715c: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=76a1b453-ea59-408c-8f1c-bedbeb11715c",
+    "keyword": "Feature",
+    "line": 1,
+    "tags": [],
+    "elements": [
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;chrome-latest-2-linux",
+        "name": "LambdaTest ToDo Scenario [linux | chrome latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 266354811
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164316520
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 102613279
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 344038990
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 139055805
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 91635539
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 348859099
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;chrome-latest-2-macos-catalina",
+        "name": "LambdaTest ToDo Scenario [mac | chrome latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 391047000
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 109532000
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62715000
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1173598000
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47060000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 337716000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 595092000
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;chrome-latest-windows-11",
+        "name": "LambdaTest ToDo Scenario [win | chrome latest / windows-11]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@chrome",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 707828900
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 133490200
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 210743500
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 463205200
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 291763700
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92585400
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 403817500
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;firefox-latest-linux",
+        "name": "LambdaTest ToDo Scenario [linux | firefox latest / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1062090493
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186097833
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169392509
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 362696783
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 309737075
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 124716637
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1187695398
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;firefox-latest-macos-catalina",
+        "name": "LambdaTest ToDo Scenario [mac | firefox latest / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 529855000
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 155131000
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 73925000
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 445159000
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 122877000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 339776000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1002311000
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;firefox-latest-windows-10",
+        "name": "LambdaTest ToDo Scenario [win | firefox latest / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@firefox",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1230449500
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 156432300
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 295032500
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 276968500
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 335188800
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 198035900
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1133024000
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;microsoft-edge-latest-1-windows-10",
+        "name": "LambdaTest ToDo Scenario [win | microsoft-edge latest-1 / windows-10]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@win",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 797524800
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 154961200
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 342750200
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 623436400
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 266330400
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 129693200
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 433533000
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;microsoft-edge-latest-2-linux",
+        "name": "LambdaTest ToDo Scenario [linux | microsoft-edge latest-2 / linux]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@linux",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10480560709
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 194540387
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 194832553
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 503704451
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 101578329
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 87814612
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 366966558
+            }
+          }
+        ]
+      },
+      {
+        "id": "todoapp;add-new-item-to-todo-list;lambdatest-todo-scenario;microsoft-edge-latest-2-macos-catalina",
+        "name": "LambdaTest ToDo Scenario [mac | microsoft-edge latest-2 / macos-catalina]",
+        "description": "",
+        "keyword": "Scenario",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          {
+            "name": "@ToDo",
+            "line": 0
+          },
+          {
+            "name": "@mac",
+            "line": 0
+          },
+          {
+            "name": "@microsoft-edge",
+            "line": 0
+          }
+        ],
+        "steps": [
+          {
+            "name": "user is on home Page",
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "Steps.ToDoSteps.user_already_on_home_page()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 308252000
+            }
+          },
+          {
+            "name": "select First Item",
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "Steps.ToDoSteps.select_first_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92572000
+            }
+          },
+          {
+            "name": "select second item",
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "Steps.ToDoSteps.select_second_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 59311000
+            }
+          },
+          {
+            "name": "add new item",
+            "keyword": "Then ",
+            "line": 8,
+            "match": {
+              "location": "Steps.ToDoSteps.add_new_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 385925000
+            }
+          },
+          {
+            "name": "verify added item",
+            "keyword": "Then ",
+            "line": 9,
+            "match": {
+              "location": "Steps.ToDoSteps.verify_added_item()"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56459000
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "Steps.Hooks.updateName(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 249281000
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "Steps.Hooks.close_the_browser(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 683638000
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
